@@ -1,0 +1,53 @@
+@baseUrl = http://localhost:3000
+
+### Create a user
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+  "name": "Alice",
+  "email": "alice@mail.com"
+}
+
+
+### Create another user
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+  "name": "Yuliia",
+  "email": "yuliia@mail.com"
+}
+
+### Get all users
+GET {{baseUrl}}/users
+
+### Get user with ID 1
+GET {{baseUrl}}/users/1
+
+### Update user with ID 1
+PUT {{baseUrl}}/users/1
+Content-Type: application/json
+
+{
+  "name": "Alice Dupont",
+  "email": "alice.dupont@mail.com"
+}
+
+### Delete user with ID 1
+DELETE {{baseUrl}}/users/1
+
+### Create a new user
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+  "name": "Bob",
+  "email": "bob@mail.com"
+}
+
+### Get all users
+GET {{baseUrl}}/users
+
+### Delete all users
+DELETE {{baseUrl}}/users
